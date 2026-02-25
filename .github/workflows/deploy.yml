@@ -21,7 +21,7 @@ jobs:
       - name: Deploy en VPS
         run: |
           ssh -o StrictHostKeyChecking=no deploy@72.62.131.183 "
-            cd /ruta/de/tu/app &&
+            cd /Users/xochitl.zapatagarcia/Documents/Prueba/APISensores_Postgres/APISensores/publish &&
             git pull &&
             docker compose up -d --build
           "
